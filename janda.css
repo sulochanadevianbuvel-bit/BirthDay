@@ -1,0 +1,251 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: #fff5f8;
+    color: #713c52;
+}
+
+/* Welcome */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(
+        135deg,
+        #ffe0eb,
+        #ffc4d8,
+        #fff0f5
+    );
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.small-text {
+    font-size: 17px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 8vw, 75px);
+    color: #d94f80;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.main-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #df6490;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #bd3e70;
+    transform: translateY(-4px);
+}
+
+/* Common sections */
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #d94f80;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.section-subtitle {
+    margin-bottom: 30px;
+}
+
+/* Surprise */
+
+.surprise {
+    background: #fffafd;
+}
+
+.gift-box {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #ffe3ed;
+    border: 2px dashed #e78ba9;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.gift-box summary {
+    color: #c84777;
+    font-size: 20px;
+    font-weight: bold;
+    list-style: none;
+}
+
+.gift-message {
+    padding-top: 25px;
+    line-height: 1.9;
+}
+
+.gift-message h3 {
+    margin-bottom: 15px;
+    color: #d94f80;
+}
+
+/* Memories */
+
+.memories {
+    background: #fff0f5;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.photo-card {
+    width: 260px;
+    padding: 12px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px #e9bfd0;
+    transition: 0.3s;
+}
+
+.photo-card:hover {
+    transform: translateY(-8px) rotate(-1deg);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.photo-card p {
+    padding: 15px 5px 5px;
+    color: #bd4f79;
+    font-weight: bold;
+}
+
+/* Birthday letter */
+
+.letter {
+    background: #fffafd;
+}
+
+.letter-card {
+    max-width: 750px;
+    text-align: left;
+    padding: 35px;
+    background: #fff0f5;
+    border: 2px dashed #e78ba9;
+    border-radius: 22px;
+    margin: 30px auto;
+    line-height: 2;
+    box-shadow: 0 8px 25px #e9bfd0;
+}
+
+.letter-card p {
+    margin: 22px 0;
+    color: #754057;
+    font-size: 15px;
+}
+
+.letter-card h3 {
+    text-align: center;
+    color: #d94f80;
+    margin: 35px 0 20px;
+    font-family: Georgia, serif;
+}
+
+.letter-card h2 {
+    text-align: center;
+    font-size: 27px;
+    margin-top: 35px;
+}
+
+.signature {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 55px 20px;
+    background: #f9c4d6;
+    color: #843b59;
+}
+
+footer h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 15px;
+}
+
+.footer-heart {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .letter-card {
+        padding: 20px;
+        line-height: 1.8;
+    }
+
+    .letter-card p {
+        font-size: 14px;
+    }
+
+    .letter-card h2 {
+        font-size: 23px;
+    }
+
+    .photo-card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
